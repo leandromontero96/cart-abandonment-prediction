@@ -241,18 +241,3 @@ def predict():
 2. **Churn Prediction**: Predecir abandono de clientes
 3. **Next Purchase**: Predecir siguiente compra
 4. **Product Recommendation**: Recomendaciones personalizadas
-
-## 📞 Soporte
-
-Para preguntas o mejoras, contactar al equipo de Data Science.
-
-## 📄 Licencia
-
-Proyecto de portfolio - Uso educativo y demostrativo
-
----
-
-**Impacto Estimado**: $1.2M - $2.5M USD/año en recuperación de ingresos
-**Complejidad**: Media-Alta
-**Tiempo de Implementación**: 4-6 semanas
-**ROI**: 400-600%
